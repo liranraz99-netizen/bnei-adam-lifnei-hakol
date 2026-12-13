@@ -203,3 +203,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--navy);outline:3px sol
   .brand-txt strong{font-size:.8125rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
